@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot | Ágora sexual 💜</title>
+
+  <link rel="icon" type="image/png" href="icono-bot.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background">
+    <canvas id="particles"></canvas>
+    <img src="bot-fondo.png" alt="bot translucido" class="bot-background">
+  </div>
+
+  <div class="container">
+    <div class="title">💜 Ágora Sexual 💬</div>
+
+    <div class="chat" id="chat">
+      <div class="message bot">
+        <div class="avatar" style="background-image: url('bot-cute.png');"></div>
+        <div class="text">¡Hola! 😊 Soy tu asistente de Ágora Sexual. Estoy aquí para hablar contigo con respeto y confianza. ¿Qué tema te gustaría tratar hoy?</div>
+      </div>
+    </div>
+
+    <input type="text" class="input" id="input" placeholder="Escribe tu mensaje aquí..." />
+    <button class="button" id="button"><i class="fa-brands fa-telegram"></i></button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
